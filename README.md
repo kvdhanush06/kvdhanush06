@@ -21,7 +21,7 @@ I focus on building production-oriented backend software with an emphasis on low
 
 - **GATE 2026 CS Qualified** — Computer Science & Information Technology
 - **Software Engineer Intern** experience at StudyCubs & AK Capital Advisors
-- **Open Source Contributor** to [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) (25k+ stars)
+- **Open Source Contributor** to [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp)
 - **Smart India Hackathon 2025** — National Round Qualifier
 
 ---
@@ -30,7 +30,7 @@ I focus on building production-oriented backend software with an emphasis on low
 
 - **Languages:** Python • TypeScript • JavaScript • SQL • Java • C/C++
 - **Frameworks & Libraries:** FastAPI • Express.js • Django • React • SQLAlchemy • Alembic • Pydantic
-- **Databases & Caching:** PostgreSQL • Redis • RabbitMQ • BullMQ • Supabase
+- **Databases & Messaging:** PostgreSQL • SQLite • Redis • RabbitMQ • BullMQ • Supabase
 - **Cloud & Infrastructure:** AWS • OCI • Docker • Nginx
 - **Developer Tools:** Git • GitHub Actions • Postman
 
@@ -68,14 +68,14 @@ Framework for building Model Context Protocol (MCP) servers and clients in Pytho
 - **Tech Stack:** TypeScript, Node.js, Express.js, Redis, BullMQ, PostgreSQL, Supabase, React, Docker, Nginx
 - **[Live Demo](https://cogniitsearch.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/CogniitSearch)**
 
-### **EduToolsHub** — *Fault-Tolerant Workflow Automation Platform*
-- Integrated external service APIs with timeout boundaries, structured fallbacks, validation, and logging.
-- **Tech Stack:** Django, Python, Requests, PostgreSQL
+### **EduToolsHub** — *Educational Productivity & Workflow Platform*
+- Django application combining study management, learning-resource discovery, utility tools, and workflow automation.
+- **Tech Stack:** Django, Python, SQLite, Requests, Bootstrap
 - **[Live Demo](https://edutoolshub.onrender.com/)** • **[Repository](https://github.com/kvdhanush06/EduToolsHub)**
 
-### **SociaSphere** — *Distributed Feed Optimization Engine & Session Service*
-- Secure session-based application focused on authenticated requests, relational feed retrieval, and database query optimization.
-- **Tech Stack:** Django, Python, PostgreSQL, REST APIs, JWT
+### **SociaSphere** — *Social Networking & Feed Platform*
+- Django social platform focused on authenticated sessions, profiles, posts, social relationships, discovery, and relational feed retrieval.
+- **Tech Stack:** Django, Python, SQLite, HTML/CSS, Pillow
 - **[Live Demo](https://sociasphere.onrender.com/)** • **[Repository](https://github.com/kvdhanush06/SociaSphere)**
 
 ### **TermsGuard** — *AI-Powered Legal Document Analyzer*
@@ -92,7 +92,7 @@ Framework for building Model Context Protocol (MCP) servers and clients in Pytho
 
 **AllKVD** is the canonical hub for my personal engineering work, products, portfolio, and professional links: https://allkvd.dev/
 
-For the most current professional information, use the **[Venkata Dhanush Kakarlamudi portfolio](https://portfolio.allkvd.dev/)** and **[resume](https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view)**.
+For current professional information, use the **[Venkata Dhanush Kakarlamudi portfolio](https://portfolio.allkvd.dev/)** and **[resume](https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view)**.
 
 ---
 
