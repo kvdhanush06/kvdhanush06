@@ -86,6 +86,11 @@ Framework for building Model Context Protocol (MCP) servers and clients in Pytho
 - Searchable directory for discovering AI applications by category, use case, pricing, and practical guides.
 - **[Live Site](https://aitoolsdirectory.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/ai-tools-directory)**
 
+### **Droply** — *Browser-Based Peer-to-Peer File Transfer*
+- Browser-based device-to-device transfer platform for sending files, folders, and text without uploads, accounts, or cloud storage, using WebRTC DataChannels for direct peer transfer and a lightweight WebSocket signaling server.
+- **Tech Stack:** React, TypeScript, Node.js, WebSocket, WebRTC, Vite, Docker
+- **[Live Demo](https://droply.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/Droply)**
+
 ---
 
 ## About the Project Portfolio
