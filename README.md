@@ -1,8 +1,6 @@
 # Hi, I'm Venkata Dhanush Kakarlamudi
 
-Backend & Systems Software Engineer specializing in **distributed architectures, high-throughput pipelines, API design, and database query optimization**.
-
-I focus on building production-oriented backend software with an emphasis on low-latency data access, background queue processing, multi-layer caching, and microservices design.
+Backend & Systems Software Engineer focused on distributed architectures, APIs, and data-intensive applications; former Software Engineer Intern at StudyCubs and AK Capital Advisors, and a **Smart India Hackathon 2023 National Round Qualifier**.
 
 ---
 
@@ -20,9 +18,10 @@ I focus on building production-oriented backend software with an emphasis on low
 ## Highlights
 
 - **GATE 2026 CS Qualified** — Computer Science & Information Technology
-- **Software Engineer Intern** experience at StudyCubs & AK Capital Advisors
+- Former **Software Engineer Intern** at StudyCubs and AK Capital Advisors
 - **Open Source Contributor** to [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp)
 - **Smart India Hackathon 2025** — National Round Qualifier
+- **Smart India Hackathon 2023** — National Round Qualifier (Team Leader)
 
 ---
 
@@ -30,9 +29,9 @@ I focus on building production-oriented backend software with an emphasis on low
 
 - **Languages:** Python • TypeScript • JavaScript • SQL • Java • C/C++
 - **Frameworks & Libraries:** FastAPI • Express.js • Django • React • SQLAlchemy • Alembic • Pydantic
-- **Databases & Messaging:** PostgreSQL • SQLite • Redis • RabbitMQ • BullMQ • Supabase
-- **Cloud & Infrastructure:** AWS • OCI • Docker • Nginx
-- **Developer Tools:** Git • GitHub Actions • Postman
+- **Databases & Messaging:** PostgreSQL • Redis • BullMQ • Supabase
+- **Cloud & Infrastructure:** Amazon Web Services (AWS) • Oracle Cloud Infrastructure (OCI) • Docker • Nginx
+- **Tools:** Git • GitHub • Postman
 
 ---
 
@@ -76,37 +75,23 @@ Framework for building Model Context Protocol (MCP) servers and clients in Pytho
 - **[Live Demo](https://edutoolshub.onrender.com/)** • **[Repository](https://github.com/kvdhanush06/EduToolsHub)**
 
 ### **SociaSphere** — *Social Networking & Feed Platform*
-- Django social platform focused on authenticated sessions, profiles, posts, social relationships, discovery, and relational feed retrieval.
+- Built a Django social platform with authenticated profiles, feeds, posts, messaging, communities, notifications, and moderation.
+- Implemented cursor-paginated feeds and discovery, with real-time messaging and notifications through Django Channels.
 - **Tech Stack:** Django, Python, SQLite, HTML/CSS, Pillow
-- **[Live Demo](https://sociasphere.onrender.com/)** • **[Repository](https://github.com/kvdhanush06/SociaSphere)**
+- **[Live Site](https://sociasphere.onrender.com/)** • **[Demo](https://youtu.be/pIHj1mT5XzU)** • **[Repository](https://github.com/kvdhanush06/SociaSphere)**
 
 ### **TermsGuard** — *AI-Powered Legal Document Analyzer*
-- Browser extension and web analyzer that parses Terms of Service and Privacy Policies to surface actionable risk insights and clause breakdowns.
-- **[Live Demo](https://termsguard.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/TermsGuard)**
+- Built a consent-driven browser extension and local URL analyzer for reviewing Terms of Service and Privacy Policies, with local analysis and an optional hosted AI provider.
+- Generates plain-language summaries, clause categories, evidence quotes, and comparisons across saved policy versions.
+- **[Live Site](https://termsguard.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/TermsGuard)**
 
 ### **AI Tools Directory** — *Searchable AI Tools Directory*
-- Searchable directory for discovering AI applications by category, use case, pricing, and practical guides.
+- Built a searchable static directory for discovering AI tools by category, audience, and use case, with comparison, alternatives, and practical guide pages.
+- Added structured metadata, sitemap, robots.txt, and llms.txt to support search and machine-readable discovery.
 - **[Live Site](https://aitoolsdirectory.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/ai-tools-directory)**
 
 ### **Droply** — *Browser-Based Peer-to-Peer File Transfer*
-- Browser-based device-to-device transfer platform for sending files, folders, and text without uploads, accounts, or cloud storage, using WebRTC DataChannels for direct peer transfer and a lightweight WebSocket signaling server.
+- Built a browser-based transfer tool for files, folders, and text over WebRTC DataChannels; the signaling server coordinates connections without handling file payloads.
+- Added receiver consent, optional password-protected transfers, transfer resume, and file integrity verification.
 - **Tech Stack:** React, TypeScript, Node.js, WebSocket, WebRTC, Vite, Docker
-- **[Live Demo](https://droply.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/Droply)**
-
----
-
-## About the Project Portfolio
-
-**AllKVD** is the canonical hub for my personal engineering work, products, portfolio, and professional links: https://allkvd.dev/
-
-For current professional information, use the **[Venkata Dhanush Kakarlamudi portfolio](https://portfolio.allkvd.dev/)** and **[resume](https://drive.google.com/file/d/1NCT6ZCa_HfxCdScqI-1Q2yA6y2c7O-qA/view)**.
-
----
-
-## Opportunities
-
-I am actively seeking **Software Engineering, Backend Engineering, and SDE-1 opportunities** where I can build scalable microservices, high-throughput APIs, and distributed architectures.
-
-- **Email:** [kvdhanush06@gmail.com](mailto:kvdhanush06@gmail.com)
-- **LinkedIn:** [linkedin.com/in/venkata-dhanush-k](https://www.linkedin.com/in/venkata-dhanush-k)
-- **Personal Hub:** [allkvd.dev](https://allkvd.dev/)
+- **[Live Site](https://droply.allkvd.dev/)** • **[Repository](https://github.com/kvdhanush06/Droply)**
